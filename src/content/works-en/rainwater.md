@@ -20,8 +20,8 @@ summary: Started from the idea of "collecting rain" and worked out that it was f
 challenge: The school wanted to collect rainwater, but the purpose would affect the size of the equipment, the layout, and how students could take part.
 decision: "First confirmed that teaching and display was the main purpose, then used the existing collection point and planned the route to fit the existing pipes and avoid the camera."
 delivered: "Built a 200-liter rainwater collection system and an interactive teaching website. Students took part in assembly and observation, while adults did the work at height. After the water-release test, the branch pipe into the barrel was raised to fix the water path."
-boundary: Student guide training and later handover are not counted as finished results.
-inUse: "Used as teaching display and extra water equipment on campus. Student guide training is planned to be finished by the end of November 2026."
+boundary: How well it collects in real rain is still to be tracked.
+inUse: "Used as teaching display and extra water equipment on campus. The last student lesson was finished on 26 November 2026, and the electronic files of the worksheet, guide script, and information sign were given to the school."
 role: I was in charge of the site assessment and the plan. I arranged the student hands-on work and adjusted the pipes based on the test. The interactive teaching tool was made with AI help. Adults did the work at height.
 related: []
 contexts: {}
@@ -96,7 +96,7 @@ blocks:
     markdown: |-
       Besides finishing the equipment, I also proposed a plan to let students take part in the building, and the school accepted it. Students worked in groups to put PVC pipe parts together, then went to the real equipment to look at the pipe layout and talk about it. Adults did the work at height and the higher-risk work.
 
-      The plan is to finish student guide training by the end of November 2026, so students can learn more about the equipment and explain the rainwater collection system to others.
+      The last lesson was finished on 26 November 2026. Students learned more about the equipment and practiced explaining the rainwater collection system to others.
   - type: gallery
     id: student-illustration
     layout: single
@@ -167,19 +167,19 @@ blocks:
     markdown: "[Try the interactive tool (in Chinese) ↗](https://shiba19901021.github.io/rainwater-prototype/index.html)　／　[View the simple operating manual (in Chinese) ↗](https://shiba19901021.github.io/rainwater-prototype/manual.html)"
   - type: results
     id: completed-and-next
-    title: Results so far and next steps
+    title: Results
     groups:
       - label: Done so far
         items:
           - The campus rainwater equipment was completed, along with the assembly and observation activities with student participation.
           - Based on what we found when water was released, the structure of the branch pipe into the barrel was changed.
           - An interactive teaching website and a simple operating manual were completed.
+          - The last student lesson was finished on 26 November 2026, and the electronic files of the worksheet, guide script, and information sign were given to the school.
       - label: Planned use
         items:
           - To be used as teaching display and extra water equipment, for watering and light cleaning on campus.
-      - label: Next steps
+      - label: Still to observe
         items:
-          - Student guide training is planned to be finished by the end of November 2026.
           - How well it collects in real rain is still to be tracked.
   - type: narrative
     id: media-note
