@@ -188,16 +188,8 @@
     "sha256": "78a94dd971c7706814dae6141fb4c2333440f828d07a377f88376ab913b40426"
   },
   {
-    "path": "images/workflow/system-help.webp",
-    "sha256": "2343ac511d226762be92490e2f0c27407ce757b35dff7b911804f7f9fad5f958"
-  },
-  {
     "path": "images/workflow/system-home.webp",
     "sha256": "af379b1272ce1d5f081c7768cb0f9e2e8c7afad5b843352e82fc9b0813d4438c"
-  },
-  {
-    "path": "images/workflow/system-monthly-calendar.webp",
-    "sha256": "ce0a7696507a4974f9b2283e5588a1c31d8579b004506eee8b008892a6fbd3e8"
   },
   {
     "path": "images/workflow/system-statistics.webp",
