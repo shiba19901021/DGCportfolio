@@ -55,7 +55,7 @@ const en: HomeText = {
     'eco-kitchen': 'A curved stove with four cooking holes and a large work table, finished inside a bamboo shed',
     rainwater: 'The finished rainwater equipment: a black storage barrel with a raised branch pipe on top, a settling pipe on the right, and three taps at the lower left',
     alishan: 'A participant with a blurred face works with tools and plant materials in a forest',
-    workflow: 'An anonymized remake of the third-stage management website, showing business record search, categories, and navigation. The interface text in the image is in Chinese',
+    workflow: 'Home page of the fourth-stage administration system in a notebook style, shown with demo data, with links to each function and the weekly schedule. The interface text in the image is in Chinese',
     'climate-program': 'Plant pots made by students from plastic bottles, standing in a cardboard box',
     'food-carbon': 'An open loose-leaf ingredient handbook showing pictures, origin, price, taste, nutrition, and numbers. The text on the cards is in Chinese',
     hunting: 'Students sit around a table in the hunting game and wait for the result. Faces are blurred with a mosaic',

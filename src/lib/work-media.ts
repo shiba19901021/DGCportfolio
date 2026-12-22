@@ -5,7 +5,7 @@ const selections: Record<string, { block: string; index?: number; fit?: 'contain
   'eco-kitchen': { block: 'completed-space' },
   rainwater: { block: 'completed-equipment' },
   alishan: { block: 'field-photos' },
-  workflow: { block: 'management-interface-image', fit: 'contain' },
+  workflow: { block: 'system-home-image', fit: 'contain' },
   'climate-program': { block: 'course-example', index: 1 },
   'food-carbon': { block: 'ingredient-handbook' },
   hunting: { block: 'waiting-for-hunt' },

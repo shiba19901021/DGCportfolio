@@ -15,15 +15,16 @@ topics:
   - 資訊設計
   - 資料重用
   - 工具整合
+  - AI 協作
 problems:
   - flow
 summary: 先整理資料從哪裡產生、由哪些工作取用，再用公式與跨表連動減少重複維護，保留必要的文件輸出。
 challenge: 業務紀錄、統計、工作日誌與文件使用相同資訊，卻分散維護並反覆核對。
-decision: 重新設計來源與取用關係，運用公式及跨表連動，同時保留同事需要的文件與列印格式。
-delivered: "資料能跨流程重複使用，產生報表、圖表與查詢資訊；其中一項業務統計由數小時縮短至約一小時內（依實際作業概略估計）。"
-boundary: 部分介面由 AI 協助製作，不代表所有系統全自動同步；不公開原始內部表單或真實業務資料。
-inUse: "辦公室約五位同事使用相關業務表單，管理網站由我維護，並依實際使用持續調整。"
-role: 主動發現工作流程中的重複作業，設計資料連動與文件處理方式，並透過 AI 協作製作管理介面，依實際使用需求持續調整。
+decision: 重新設計來源與取用關係，運用公式及跨表連動，同時保留同事熟悉的輸入方式，以及需要的文件與列印格式。
+delivered: "完成四個階段的改善，新版行政管理系統已上線；資料能跨流程重複使用，產生報表、圖表與查詢資訊；其中一項業務統計由數小時縮短至約一小時內（依實際作業概略估計）。"
+boundary: 管理網站的程式主要由 AI 協作撰寫，不代表所有系統全自動同步；不公開原始內部表單或真實業務資料。
+inUse: "辦公室約五位同事使用相關業務表單，新版管理網站於 2026 年 12 月上線，由我維護，並依實際使用持續調整。"
+role: 主動發現工作流程中的重複作業，設計資料連動與文件處理方式，決定系統功能與統計規則，並透過 AI 協作製作管理網站，分階段測試、驗收與調整。
 related: []
 contexts: {}
 blocks:
@@ -73,7 +74,7 @@ blocks:
 
       原本，我希望同事直接在網站輸入業務紀錄。不過，實際負責紀錄的同事更習慣 Google Sheets，覺得原有表格比較容易掌控。我沒有要求對方換掉熟悉的工具，而是將輸入與後續分析分開安排。
 
-      最後，業務負責人繼續在 Google Sheets 輸入與管理紀錄。每個月結束後，再下載當月資料，上傳至管理網站，由網站處理後續的查詢、統計、分析與報告資訊。這樣保留了同事原本的工作方式，也讓整理好的資料能繼續用在下一步。
+      最後，業務負責人繼續在 Google Sheets 輸入與管理紀錄。在這個階段，每個月結束後再下載當月資料，上傳至管理網站，由網站處理後續的查詢、統計、分析與報告資訊。這樣保留了同事原本的工作方式，也讓整理好的資料能繼續用在下一步。
   - type: gallery
     id: management-interface-image
     layout: single
@@ -94,7 +95,90 @@ blocks:
 
       後來將業務資料匯入網站，就能先產生報告需要的統計結果與圖表，再取用到正式報告中。依實際作業經驗概略估算，這項統計整理工作由數小時縮短至約一小時內；報告撰寫則接著使用整理好的結果。
 
-      管理網站目前已用於業務執行場次、週會與課程檢討資訊，以及報告所需的查詢與分析。年底才會需要的歷年資料統計功能，我先留待有實際需求時再製作。
+      這個階段的網站，用於業務執行場次、週會與課程檢討資訊，以及報告所需的查詢與分析。年底才會需要的歷年資料統計功能，當時先留待有實際需求時再製作。
+  - type: narrative
+    id: rebuild-system
+    title: 從我能用，到同事也能維護
+    markdown: |-
+      第三階段的網站解決了查詢與統計，但功能是依需求陸續加上去的，小小的調整也常得由我處理。我決定重新整理需求，做出第四階段的行政管理系統，2026 年 12 月正式上線。
+
+      這次的程式主要由 AI 撰寫。我負責釐清工作流程、決定功能與統計規則、挑選介面設計，再分階段測試與驗收。每個階段先討論目標再動工，也刻意不做用不到的功能。
+  - type: gallery
+    id: system-home-image
+    layout: single
+    images:
+      - src: /images/workflow/system-home.webp
+        approved: true
+        preview: false
+        alt: "第四階段行政管理系統的首頁示意，以手帳風格呈現各項功能入口與本週行程"
+        caption: "第四階段介面，以示範資料呈現，單位名稱與標誌已替換：首頁整理各項工作入口與本週行程。"
+        ratio: natural
+        fit: contain
+  - type: narrative
+    id: connected-week
+    title: 預約填一次，接著用在一整週的工作
+    markdown: |-
+      課程預約是許多工作的起點。新系統讓同一份預約清單，接著用在週會紀錄、團隊的 Google 日曆、寄給帶隊老師的行前通知，以及每月張貼的 A3 行事曆，不必在每個地方重新輸入。
+
+      會議結束後，週會與課程檢討紀錄可以輸出成 PDF，寄給相關人員並存進雲端資料夾。寄信與更新日曆仍由人按下按鈕確認，不會自動送出。
+  - type: gallery
+    id: system-meeting-image
+    layout: single
+    images:
+      - src: /images/workflow/system-weekly-meeting.webp
+        approved: true
+        preview: false
+        alt: "第四階段週會紀錄頁示意，呈現任務指派與課程預約清單"
+        caption: "第四階段介面，以示範資料呈現：週會紀錄集中任務指派與課程預約，人名與單位皆為虛構。"
+        ratio: natural
+        fit: contain
+  - type: gallery
+    id: system-calendar-image
+    layout: single
+    images:
+      - src: /images/workflow/system-monthly-calendar.webp
+        approved: true
+        preview: false
+        alt: "系統輸出的 A3 月行事曆示意，列出課程、會議與志工"
+        caption: "以示範資料輸出的 A3 月行事曆：課程由預約清單帶入，再合併會議、志工與假日。"
+        ratio: natural
+        fit: contain
+  - type: narrative
+    id: trusted-numbers
+    title: 統計要能回頭查，數字才放心用
+    markdown: |-
+      同事仍然在 Google Sheets 填寫業務紀錄，這個習慣沒有改變。原本每個月要下載再上傳的步驟，改成在網站按一次更新，就能讀取最新紀錄、問卷與商品販售資料。
+
+      統計一律以業務執行總紀錄為準，系統不自行更正內容。主要數字可以點開，查看由哪些場次加總而來；計算公式另外寫了自動測試，年度結算後資料就固定下來。先前留待日後處理的歷年比較與趨勢圖，也在這一版完成。
+  - type: gallery
+    id: system-statistics-image
+    layout: single
+    images:
+      - src: /images/workflow/system-statistics.webp
+        approved: true
+        preview: false
+        alt: "第四階段數據統計頁示意，呈現年度目標達成率圖表與各類服務統計表"
+        caption: "第四階段介面，數字皆為虛構：年度達成率圖表可直接取用到報告，表格數字可查看來源場次。"
+        ratio: natural
+        fit: contain
+  - type: narrative
+    id: shared-upkeep
+    title: 把維護方法也留在系統裡
+    markdown: |-
+      人員、課程選項、信件範本與試算表來源，現在都能在設定頁調整，不需要修改程式。網站內附操作與管理說明，並設有使用權限與每週自動備份。
+
+      我也整理了給 AI 工具閱讀的技術文件，記錄規則與修改步驟。日後需要調整功能時，可以從同一份說明開始。
+  - type: gallery
+    id: system-help-image
+    layout: single
+    images:
+      - src: /images/workflow/system-help.webp
+        approved: true
+        preview: false
+        alt: "第四階段使用說明頁示意，依每週流程列出操作步驟"
+        caption: "第四階段介面：使用說明依每週工作順序編排，並可直接前往對應頁面。"
+        ratio: natural
+        fit: contain
   - type: narrative
     id: leave-documents
     title: 假單仍然要交，但不用逐張重填
@@ -125,7 +209,7 @@ blocks:
     id: everyday-use
     title: 其他工作，也從少整理一次開始
     markdown: |-
-      週會紀錄原本使用 Word，後來調整到 Google Sheets，方便累積、共同查詢，也保留需要的列印格式。工作安排則配合 Google Calendar 等既有工具處理，部分週會與課程檢討資訊再納入網站，讓需要時能較快找到紀錄。
+      週會紀錄原本使用 Word，後來調整到 Google Sheets，方便累積、共同查詢，也保留需要的列印格式。工作安排則配合 Google Calendar 等既有工具處理，週會與課程檢討紀錄後來也納入網站，讓需要時能較快找到。
 
       辦公室約五位同事已使用相關業務表單，平常仍以既有表單處理工作；公式調整與網站修改主要由我負責，隨著實際使用繼續調整。
 
@@ -133,5 +217,5 @@ blocks:
 detailIntro:
   title: 工作流程改善與自動化
   subtitle: 從重複填寫紀錄，到讓資料接著用在日誌與報告
-  introduction: 在多年日常工作中，我逐步整理業務紀錄的引用關係，減少日誌與統計反覆填寫相同資訊。後來以 AI 協作製作管理網站，保留同事熟悉的表格輸入方式，再定期匯入資料供查詢、統計與報告使用；請假等行政文件則依實際需求另外改善。
+  introduction: 在多年日常工作中，我逐步整理業務紀錄的引用關係，減少日誌與統計反覆填寫相同資訊。後來以 AI 協作製作管理網站，保留同事熟悉的表格輸入方式，再讓資料接著用在查詢、統計與報告；最新一版進一步串起預約、週會、日曆與行前通知，並讓同事能自行調整設定。請假等行政文件則依實際需求另外改善。
 ---
